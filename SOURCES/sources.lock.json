@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 3,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "apache-ant-1.10.15-src.tar.xz",
+      "gost12": "28f861df68da13f401c9cd4cb486c7519af418e63d3e23d9283f382352d22622",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "apache-ant-1.10.15-src.tar.xz",
+      "remote_url": "https://archive.apache.org/dist/ant/source/apache-ant-1.10.15-src.tar.xz",
+      "sha256": "6c6e4c15233cb7b9851283051f99a9f04aa0e3291375138ea50399717d489878",
+      "size": 3780456,
+      "token": "https://archive.apache.org/dist/ant/source/apache-ant-1.10.15-src.tar.xz",
+      "wanted": "apache-ant-1.10.15-src.tar.xz"
+    },
+    {
+      "dst_name": "hamcrest-2.2.jar",
+      "gost12": "c88878e312c3d8b9262654cda7f5444bc2dc4e17144ed20a426332fee3625a99",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "hamcrest-2.2.jar",
+      "remote_url": "https://repo1.maven.org/maven2/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar",
+      "sha256": "5e62846a89f05cd78cd9c1a553f340d002458380c320455dd1f8fc5497a8a1c1",
+      "size": 123360,
+      "token": "https://repo1.maven.org/maven2/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar",
+      "wanted": "hamcrest-2.2.jar"
+    },
+    {
+      "dst_name": "maven-ant-tasks-2.1.3.tar.gz",
+      "gost12": "14964e2c8b5d6a4f94b8f11e5808ccef9954b6bf8a43058c5d4eea25c1fc545c",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "maven-ant-tasks-2.1.3.tar.gz",
+      "remote_url": "https://packages.vmware.com/photon/photon_sources/1.0/maven-ant-tasks-2.1.3.tar.gz",
+      "sha256": "ae5b6548dbb3f0d71865e1be9bffd13ca7bb65a3cb5d89eaee97ea7e70e1f0ba",
+      "size": 1169712,
+      "token": "https://packages.vmware.com/photon/photon_sources/1.0/maven-ant-tasks-2.1.3.tar.gz",
+      "wanted": "maven-ant-tasks-2.1.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "apache-ant",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.10.15-1",
+    "name": "apache-ant",
+    "release": "1",
+    "version": "1.10.15"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "apache-ant.spec",
+    "gost12": "88ee9d85d55f85173b06f9bf2ece4d8c06f3081183e7acc4e456d6b7041e3dc7",
+    "preprocessed_sha256": "9b2cf87e35caa6bcd6515266b4e6e6c280e41c88b409522b030cae88c84bcce5",
+    "sha256": "51abf15d28fe86840b0db55dfe3414009dc958ba9f999e3b99fad891b612b40a"
+  }
+}

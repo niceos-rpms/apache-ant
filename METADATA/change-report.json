@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "apache-ant",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.10.15-1",
+        "old": "1.10.15-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "apache-ant",
+        "old": "apache-ant"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.10.15",
+        "old": "1.10.15"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "apache-ant-1.10.15-src.tar.xz",
+        "hamcrest-2.2.jar",
+        "maven-ant-tasks-2.1.3.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "51abf15d28fe86840b0db55dfe3414009dc958ba9f999e3b99fad891b612b40a",
+      "exists_in_core": true,
+      "new_sha256": "51abf15d28fe86840b0db55dfe3414009dc958ba9f999e3b99fad891b612b40a",
+      "old_lock_sha256": "51abf15d28fe86840b0db55dfe3414009dc958ba9f999e3b99fad891b612b40a"
+    },
+    "spec_file": "apache-ant.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "apache-ant",
+  "run_id": "20260427T175349Z"
+}

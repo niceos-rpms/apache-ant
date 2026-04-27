@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://ant.apache.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "apache-ant",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "apache-ant"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "51abf15d28fe86840b0db55dfe3414009dc958ba9f999e3b99fad891b612b40a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9342e0fbf1120a686fef93d18052a98385d5e5134f4772080ae322556870c9e2"
+        }
+      ],
+      "purl": "pkg:rpm/apache-ant@1.10.15-1",
+      "type": "library",
+      "version": "1.10.15-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c6e4c15233cb7b9851283051f99a9f04aa0e3291375138ea50399717d489878"
+        }
+      ],
+      "name": "apache-ant-1.10.15-src.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://archive.apache.org/dist/ant/source/apache-ant-1.10.15-src.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "apache-ant-1.10.15-src.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5e62846a89f05cd78cd9c1a553f340d002458380c320455dd1f8fc5497a8a1c1"
+        }
+      ],
+      "name": "hamcrest-2.2.jar",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://repo1.maven.org/maven2/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "hamcrest-2.2.jar"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ae5b6548dbb3f0d71865e1be9bffd13ca7bb65a3cb5d89eaee97ea7e70e1f0ba"
+        }
+      ],
+      "name": "maven-ant-tasks-2.1.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://packages.vmware.com/photon/photon_sources/1.0/maven-ant-tasks-2.1.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "maven-ant-tasks-2.1.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://ant.apache.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "apache-ant",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "apache-ant"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "51abf15d28fe86840b0db55dfe3414009dc958ba9f999e3b99fad891b612b40a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9342e0fbf1120a686fef93d18052a98385d5e5134f4772080ae322556870c9e2"
+        }
+      ],
+      "purl": "pkg:rpm/apache-ant@1.10.15-1",
+      "type": "library",
+      "version": "1.10.15-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
